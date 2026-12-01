@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment Variables & Secrets
+.env
+**/.env
+.env.local
+
+# Production Builds
+dist/
+build/
+
+# Logs & Caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+*.log
+
+# Uploads & Temporary Files
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store
+Thumbs.db
+
+# IDE / Editor Configs
+.vscode/
+.idea/
+*.swp
+*.swo
